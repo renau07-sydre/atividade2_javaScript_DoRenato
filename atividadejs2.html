@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Exercícios</title>
+</head>
+<body>
+
+<script>
+
+// ===============================
+// 1. A + B < C
+// ===============================
+function questao1() {
+    let A = Number(prompt("Digite A:"));
+    let B = Number(prompt("Digite B:"));
+    let C = Number(prompt("Digite C:"));
+
+    if (A + B < C) {
+        alert("A soma de A + B é menor que C.");
+    } else {
+        alert("A soma de A + B NÃO é menor que C.");
+    }
+}
+
+// ===============================
+// 2. Par ou Ímpar
+// ===============================
+function questao2() {
+    let n = Number(prompt("Digite um número:"));
+
+    if (n % 2 === 0) {
+        alert("O número é PAR");
+    } else {
+        alert("O número é ÍMPAR");
+    }
+}
+
+// ===============================
+// 3. Se iguais soma, senão multiplica
+// ===============================
+function questao3() {
+    let A = Number(prompt("Digite A:"));
+    let B = Number(prompt("Digite B:"));
+
+    let C;
+
+    if (A === B) {
+        C = A + B;
+    } else {
+        C = A * B;
+    }
+
+    alert("Resultado C = " + C);
+}
+
+// ===============================
+// 4. Dobro (positivo) ou triplo (negativo)
+// ===============================
+function questao4() {
+    let n = Number(prompt("Digite um número:"));
+
+    if (n >= 0) {
+        alert("Dobro: " + (n * 2));
+    } else {
+        alert("Triplo: " + (n * 3));
+    }
+}
+
+// ===============================
+// 5. Some 5 se par, 8 se ímpar
+// ===============================
+function questao5() {
+    let n = Number(prompt("Digite um número:"));
+
+    if (n % 2 === 0) {
+        alert("Resultado: " + (n + 5));
+    } else {
+        alert("Resultado: " + (n + 8));
+    }
+}
+
+// ===============================
+// 6. Peso ideal (homem/mulher)
+// ===============================
+function questao6() {
+    let h = Number(prompt("Digite sua altura (em metros):"));
+    let sexo = prompt("Digite seu sexo (M/F):").toUpperCase();
+
+    let pesoIdeal;
+
+    if (sexo === "M") {
+        pesoIdeal = (72.7 * h) - 58;
+    } else {
+        pesoIdeal = (62.1 * h) - 44.7;
+    }
+
+    alert("Seu peso ideal é: " + pesoIdeal.toFixed(2));
+}
+
+// ===============================
+// 7. IMC + Condição
+// ===============================
+function questao7() {
+    let peso = Number(prompt("Digite seu peso:"));
+    let altura = Number(prompt("Digite sua altura:"));
+
+    let imc = peso / (altura * altura);
+    let condicao = "";
+
+    if (imc < 18.5) {
+        condicao = "Abaixo do peso";
+    } else if (imc < 25) {
+        condicao = "Peso normal";
+    } else if (imc < 30) {
+        condicao = "Acima do peso";
+    } else {
+        condicao = "Obeso";
+    }
+
+    alert("IMC: " + imc.toFixed(2) + "\nCondição: " + condicao);
+}
+
+</script>
+
+<h2>Exercícios</h2>
+
+<button onclick="questao1()">1 - A + B < C</button><br><br>
+<button onclick="questao2()">2 - Par ou Ímpar</button><br><br>
+<button onclick="questao3()">3 - Soma ou Multiplicação</button><br><br>
+<button onclick="questao4()">4 - Dobro ou Triplo</button><br><br>
+<button onclick="questao5()">5 - Soma 5 ou 8</button><br><br>
+<button onclick="questao6()">6 - Peso Ideal</button><br><br>
+<button onclick="questao7()">7 - IMC</button>
+
+</body>
+</html>
